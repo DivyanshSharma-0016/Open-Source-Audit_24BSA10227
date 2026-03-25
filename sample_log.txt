@@ -1,0 +1,5 @@
+Error: file not found
+Warning: low memory
+Error: connection failed
+Info: process started
+Warning: disk space low
